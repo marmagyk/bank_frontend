@@ -1,4 +1,4 @@
-.wrapper {
+.root{
     position: relative;
     width: 440px;
     max-width: 90%;
@@ -13,9 +13,10 @@
         0 0 25px rgba(85, 230, 208, 0.4),
         0 0 50px rgba(85, 230, 208, 0.2);
     box-sizing: border-box;
+   
 }
 
-.wrapper h1 {
+.root h1 {
     text-align: center;
     font-size: 34px;
     color: #55e6d0;
@@ -24,14 +25,14 @@
     animation: h1 5s ease-in-out infinite;
 }
 
-.wrapper label {
+.root label {
     display: block;
     margin-bottom: 10px;
     color: #cbd5e1;
     font-size: 16px;
 }
 
-.wrapper input {
+.root input {
     display: block;
     width: 100%; 
     padding: 15px;
@@ -45,16 +46,16 @@
     transition: 0.25s;
 }
 
-.wrapper input:focus {
+.root input:focus {
     border-color: #55e6d0;
     box-shadow: 0 0 12px rgba(85, 230, 208, 0.15);
 }
 
-.wrapper input::placeholder {
+.root input::placeholder {
     color: #718096;
 }
 
-.wrapper button {
+.root button {
     width: 100%;
     padding: 15px;
     margin-top: 8px;
@@ -71,10 +72,6 @@
     transition: 0.25s;
 }
 
-.wrapper button:hover {
-    background: #55e6d0;
-    transform: translateY(-2px);
-}
 .input-box {
     position: relative;
     width: 100%;
@@ -94,33 +91,6 @@
 
 .input-box input {
     padding-left: 45px;
-}
-
-
-.wrapper {
-    width: 460px;
-    max-width: 90%;
-    padding: 35px;
-
-    display: flex;
-    flex-direction: column;
-    gap: 17px;
-
-    background: rgba(12, 20, 32, 0.88);
-    backdrop-filter: blur(12px);
-
-    border: 1px solid #55e6d0;
-    border-radius: 22px;
-
-    box-shadow:
-        0 0 5px #55e6d0,
-        0 0 15px rgba(85, 230, 208, 0.5),
-        0 0 35px rgba(85, 230, 208, 0.2);
-
-    box-sizing: border-box;
-
-    align-self: center;
-    justify-self: center;
 }
 
 a.auth {
@@ -144,14 +114,6 @@ a.auth {
     transition: 0.25s;
 }
 
-.wrapper h1 {
-    text-align: center;
-    color: #55e6d0;
-    background: transparent;
-    font-size: 32px;
-    margin: 0 0 10px;
-    animation: h1 5s ease-in-out infinite;
-}
 
 @keyframes h1 {
     0% {
@@ -170,27 +132,27 @@ a.auth {
     }
 }
 
-.wrapper nav {
+.root nav {
     display: flex;
     flex-direction: column;
     gap: 10px;
 }
 
-.wrapper .bt:hover {
+a.auth:hover {
     background: rgba(85, 230, 208, 0.18);
     border-color: #55e6d0;
     box-shadow: 0 0 15px rgba(85, 230, 208, 0.35);
     transform: translateY(-2px);
 }
 
-.tariffs-container {
+.rate-container {
     display: grid;
     grid-template-columns: repeat(4, 220px);
     justify-content: center;
     gap: 20px;
 }
 
-.tariff {
+.rate {
     border: 2px solid #55e6d0;
     border-radius:20px;
     max-width: 90%;

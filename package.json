@@ -32,6 +32,7 @@
         "#rates": "./src/entry/Rates.tsx",
         "#login": "./src/entry/Login.tsx",
         "#reg": "./src/entry/Registration.tsx",
-        "#auth": "./src/entry/Authorization.tsx"
+        "#auth": "./src/entry/Authorization.tsx",
+        "#input": "./src/entry/input.tsx"
     }
 }

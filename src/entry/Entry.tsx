@@ -8,7 +8,7 @@ import "#entry/style.css"
 function Entry({children}) {
     return (
         <>
-            <form className='wrapper'>
+            <form className='root'>
                 <h1>
                     Nexus bank
                 </h1>

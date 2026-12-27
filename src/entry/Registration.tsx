@@ -74,6 +74,7 @@ function Registration() {
                     className="input-box"
                 >
                     <input
+                        pattern="[0-9]*"
                         value={register.phone}
                         onChange={(e) => {
                             setRegister({

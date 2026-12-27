@@ -1,6 +1,10 @@
+import { useState,useEffect, useCallback } from "react";
+
+
 function Card() {
+    
     return (
-        <>
+        <> 
             <label>
                 Введите номер карты
                 <div
@@ -10,7 +14,7 @@ function Card() {
                         className="bx bxs-credit-card"
                     /> 
                     <input
-                        onChange={(e) => { }}
+                        onChange={(e) => {e.target.value}}
                         type='text'
                         minLength={16}
                         maxLength={16}
@@ -28,7 +32,7 @@ function Card() {
                         className='bx bxs-lock-alt'
                     />
                     <input
-                        onChange={(e) => { }}
+                       onChange={((e)=>e.target.value)}
                         type='password'
                         minLength={9}
                         maxLength={20}
@@ -37,7 +41,6 @@ function Card() {
                     />     
                 </div>
             </label>
-
             <button
                 type="submit"
             >

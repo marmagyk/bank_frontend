@@ -1,8 +1,9 @@
 import AuthLink from "#entry/AuthLink"
- 
+
 
 function Authorization() {
-    return (
+    
+return (
         <>
             <AuthLink
                 pathname="/login"
@@ -30,6 +31,7 @@ function Authorization() {
             >
                 Стать клиентом
             </AuthLink>
+           
         </>
     )
 }
