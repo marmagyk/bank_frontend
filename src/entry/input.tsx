@@ -1,10 +1,9 @@
-import { ReactNode } from "react";
-import { HTMLInputTypeAttribute } from "react"
-import { useTranslation } from "react-i18next"
+import type {  HTMLInputTypeAttribute } from "react";
+
 
 type CustomInputProps = {
-    icon:ReactNode;
-    type?:React.HTMLInputTypeAttribute;
+    icon:string;
+    type?:HTMLInputTypeAttribute;
     required?:boolean;
     className?:string;
     placeholder:string;
@@ -19,9 +18,19 @@ function CustomInput({
     placeholder 
 }:CustomInputProps){
     return(
-    <>
-        <div>
-        </div></>)}
+   
+        <div className="root">
+            <i className={`bx ${icon}`} />
+
+            <input
+            type={type}
+            className={className}
+            required={required}
+            placeholder={placeholder}
+            />
+        </div>
+ 
+        )}
     
 export{
     CustomInput
