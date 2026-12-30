@@ -1,4 +1,4 @@
-import AuthLink from "#entry/AuthLink"
+import AuthLink from "#AuthLink"
 
 
 function Authorization() {

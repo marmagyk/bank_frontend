@@ -1,51 +1,36 @@
 import { useState,useEffect, useCallback } from "react";
-
+import { CustomInput} from "#input";
 
 function Card() {
     
     return (
         <> 
-            <label>
-                Введите номер карты
-                <div
-                    className="input-box"
-                >
-                    <i
-                        className="bx bxs-credit-card"
-                    /> 
-                    <input
-                        onChange={(e) => {e.target.value}}
-                        type='text'
-                        minLength={16}
-                        maxLength={16}
-                        placeholder='xxxx xxxx xxxx xxxx'
-                    />
-                </div>
-            </label>
+            <form>
+                <label>
+                    Введите номер карты
+                     <CustomInput
+                            icon="bx bxs-credit-card"
+                            minLength={16}
+                            maxLength={16}
+                            placeholder='xxxx xxxx xxxx xxxx'
+                            type="text"
+                            >
+                     </CustomInput>
+                </label>
 
-            <label>
-                Введите пароль
-                <div
-                    className="input-box"
+                <label>
+                    Введите пароль
+                        <CustomInput
+                            icon = ' bxs-lock-alt'                                                 
+                            >
+                        </CustomInput>  
+                </label>
+                <button
+                    type="submit"
                 >
-                    <i
-                        className='bx bxs-lock-alt'
-                    />
-                    <input
-                       onChange={((e)=>e.target.value)}
-                        type='password'
-                        minLength={9}
-                        maxLength={20}
-                        placeholder='*******'
-                        required
-                    />     
-                </div>
-            </label>
-            <button
-                type="submit"
-            >
-                Войти
-            </button>
+                    Войти
+                </button>
+            </form>
         </>
     )
 }

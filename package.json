@@ -33,6 +33,7 @@
         "#login": "./src/entry/Login.tsx",
         "#reg": "./src/entry/Registration.tsx",
         "#auth": "./src/entry/Authorization.tsx",
-        "#input": "./src/entry/input.tsx"
+        "#input": "./src/input.tsx",
+        "#AuthLink":"./src/entry/AuthLink.tsx"
     }
 }

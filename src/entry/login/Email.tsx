@@ -1,45 +1,31 @@
+import { CustomInput} from "#input";
 function Email() {
     return (
         <>
-            <label>
-                Введите почту
-                <div
-                    className="input-box"
+            <form>
+                <label>
+                    Введите почту
+                        <CustomInput                    
+                            icon=' bx-user'                      
+                            placeholder='Name'
+                            type="email"                           
+                        >                            
+                        </CustomInput>                
+                </label>
+
+                <label>
+                    Введите пароль
+                        <CustomInput
+                            icon =' bxs-lock-alt'                                                  
+                        >
+                        </CustomInput>  
+                </label>
+                <button
+                    type="submit"
                 >
-                    <i
-                        className='bx bx-user'
-                    />
-                    <input
-                        onChange={(e) => { }}
-                        type='text'
-                        placeholder='Name'
-                        required
-                    />
-                </div>
-            </label>
-            <label>
-                Введите пароль
-                <div
-                    className="input-box"
-                >
-                    <i
-                        className='bx bxs-lock-alt'
-                    />
-                    <input
-                        onChange = {(e) => { }}
-                        type='password'
-                        minLength={9}
-                        maxLength={20}
-                        placeholder='*******'
-                        required
-                    />
-                </div>
-            </label>
-            <button
-                type="submit"
-            >
-                Войти
-            </button>
+                    Войти
+                </button>
+            </form>
         </>
     )
 }
