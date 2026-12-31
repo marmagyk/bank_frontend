@@ -145,7 +145,7 @@ a.auth:hover {
     transform: translateY(-2px);
 }
 
-.rate-container {
+.rates-container {
     display: grid;
     grid-template-columns: repeat(4, 220px);
     justify-content: center;
